@@ -53,3 +53,21 @@
 | **Day 50** | Call Stack, Execution Context & Event Loop | Heap, Call Stack, Web APIs, Microtask Queue (Promises) vs Callback Queue. | Trace execution order of mixed `console.log`, `setTimeout`, and `Promise` snippets. |
 
 ---
+
+
+## Phase 4: Projects & Final Revision (Days 51–60)
+
+> **Goal:** Consolidate everything into working, portfolio-ready applications that mirror real frontend-to-backend workflows.
+
+| Day | Exact Topic | Learning Objective & Internal Working | Daily Practical Task |
+| :--- | :--- | :--- | :--- |
+| **Day 51** | Portfolio Website: HTML Structure | Semantic layout for Hero, Skills, Projects, and Contact sections. | Write clean, accessible HTML for your personal developer portfolio. |
+| **Day 52** | Portfolio Website: CSS & Responsive Layout | Grid/Flexbox alignment, CSS variables, mobile-first breakpoints. | Style the portfolio and verify responsiveness across mobile, tablet, and desktop widths. |
+| **Day 53** | Portfolio Website: JS Interactivity | Mobile menu toggle, project filtering, smooth scroll & contact form handling. | Add JS interactivity and **complete Project 1 (Portfolio Deadline)**. |
+| **Day 54** | To-Do App: UI & DOM Architecture | State-driven UI thinking (separating data array from DOM rendering). | Build the To-Do interface and render tasks dynamically from a state array. |
+| **Day 55** | To-Do App: CRUD & Local Storage | Create, Read, Update (toggle complete), Delete + `localStorage` sync. | Wire full CRUD operations and **complete Project 2 (To-Do App Deadline)**. |
+| **Day 56** | Form Validation & API Payload Builder | Complex multi-field validation + formatting output as a clean JSON payload & **Weekly Test 8**. | Build an interactive registration form that validates and logs a backend-ready JSON object. |
+| **Day 57** | Weather App using Fetch API | Async API calls, query parameters, loading spinners, error banners (404 city not found). | Build a live Weather Dashboard consuming a public weather REST API (**Project 3 Deadline**). |
+| **Day 58** | Testing, Edge Cases & DevTools Debugging | Network throttling, empty states, console errors, responsive audit across all projects. | Audit and fix edge cases across your Portfolio, To-Do, and Weather apps. |
+| **Day 59** | Full Stack-Ready Frontend Revision | Rapid revision of HTML forms, CSS Grid/Flexbox, DOM events, Promises, Fetch & Event Loop. | Review notes and complete a comprehensive 30-question mixed revision drill. |
+| **Day 60** | **Final Practical Assessment & Capstone** | End-to-end build: Fetch API data, filter/search via JS, submit via validated form. | **Final Assessment:** Build a Mini Task/Issue Tracker connected to a mock REST API. 
